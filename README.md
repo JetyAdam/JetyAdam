@@ -2,7 +2,11 @@
 
 I'm a Full-stack Azure Platform Engineer at NN Digital Hub, based in the Czech Republic. Before that, I helped build the **[Red Hat Hybrid Cloud Console](https://console.redhat.com)** at **Red Hat**, with [80+ merged pull requests](https://github.com/search?q=author%3AJetyAdam+is%3Apr+is%3Amerged+org%3ARedHatInsights&type=pullrequests) across 15 of its open source repositories.
 
-I work with Python, FastAPI, TypeScript, React and Azure.
+**What I work with**
+
+- **Cloud:** Azure
+- **Backend:** Python, FastAPI, Node.js
+- **Frontend:** TypeScript, React
 
 ### What I built at Red Hat
 
