@@ -1,27 +1,24 @@
 ### Hi, I'm Adam
 
-I'm a Full-stack Azure Platform Engineer at NN Digital Hub, based in the Czech Republic. I work with Python, FastAPI, TypeScript, React and Azure.
+I'm a Full-stack Azure Platform Engineer at NN Digital Hub, based in the Czech Republic. Before that, I helped build the **[Red Hat Hybrid Cloud Console](https://console.redhat.com)** at **Red Hat**, with [80+ merged pull requests](https://github.com/search?q=author%3AJetyAdam+is%3Apr+is%3Amerged+org%3ARedHatInsights&type=pullrequests) across 15 of its open source repositories.
 
-I also work with AI a lot. I've built a personal AI assistant and a multi-agent stock research system, and I'm currently focused on retrieval (RAG), hybrid search and evals.
+I work with Python, FastAPI, TypeScript, React and Azure.
 
-### Previously at Red Hat
+### What I built at Red Hat
 
-I worked on the platform behind the [Red Hat Hybrid Cloud Console](https://console.redhat.com), mostly in the open:
+- **[Global Learning Resources](https://github.com/RedHatInsights/learning-resources)**: I set up this console page across four repositories, then added search, filtering and a YAML editor for content creators. I also built the API filtering behind it in [quickstarts](https://github.com/RedHatInsights/quickstarts), a Go service.
+- **[Console shell](https://github.com/RedHatInsights/insights-chrome)**: I worked on the shared frontend that console apps run in. I exposed its search API to other apps through module federation and moved parts of its state to Jotai.
+- **[Frontend asset proxy](https://github.com/RedHatInsights/frontend-asset-proxy)**: I built the initial version of this proxy, which serves frontend assets from S3 storage.
+- **[Certificate manager](https://github.com/JetyAdam/certificate-manager-overview)**: I was one of two developers of this internal full-stack app, which tracks SSL/TLS certificates and warns teams before they expire. The source is private, so the link is an overview.
 
-**Frontend**
-- [learning-resources](https://github.com/RedHatInsights/learning-resources): the global learning resources page, with search, filtering and a YAML editor for content creators
-- [insights-chrome](https://github.com/RedHatInsights/insights-chrome): the console's shared shell, including a search API exposed through module federation
-- [frontend-components](https://github.com/RedHatInsights/frontend-components): shared types and components used across console apps
+I also contributed to:
 
-**Backend and infrastructure**
-- [quickstarts](https://github.com/RedHatInsights/quickstarts): API filtering and content tags for the Go service behind learning resources
 - [chrome-service-backend](https://github.com/RedHatInsights/chrome-service-backend): configuration and build pipelines for the console's backend service
-- [frontend-asset-proxy](https://github.com/RedHatInsights/frontend-asset-proxy): the initial version of a proxy serving frontend assets from S3
+- [frontend-components](https://github.com/RedHatInsights/frontend-components): shared types and components used across console apps
 - [frontend-development-proxy](https://github.com/RedHatInsights/frontend-development-proxy): custom routes for proxying multiple URLs during local development
 - [insights-frontend-builder-common](https://github.com/RedHatInsights/insights-frontend-builder-common): shared build logic for frontend apps
+- [platform-frontend-ai-toolkit](https://github.com/RedHatInsights/platform-frontend-ai-toolkit): an AI agent that helps configure Vault external secrets
 
-**AI tooling**
-- [platform-frontend-ai-toolkit](https://github.com/RedHatInsights/platform-frontend-ai-toolkit): an agent that helps configure Vault external secrets
+### Working with AI
 
-**Internal**
-- [Certificate manager](https://github.com/JetyAdam/certificate-manager-overview): a full-stack app for tracking SSL/TLS certificates, built by two developers (overview only, the source is private)
+I work with AI a lot. I've built a personal AI assistant and a multi-agent stock research system, and I'm currently focused on retrieval (RAG), hybrid search and evals.
