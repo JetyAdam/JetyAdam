@@ -1,6 +1,6 @@
 ### Hi, I'm Adam
 
-I'm a Full-stack Azure Platform Engineer at NN Digital Hub, based in the Czech Republic. Before that, I helped build the **[Red Hat Hybrid Cloud Console](https://console.redhat.com)** at **Red Hat**. My public work there includes [80+ merged pull requests](https://github.com/search?q=author%3AJetyAdam+is%3Apr+is%3Amerged+org%3ARedHatInsights&type=pullrequests) across 15 open source repositories, on top of my work in private ones.
+I'm a Full Stack Azure Platform Engineer at NN Digital Hub, based in the Czech Republic. Before that, I helped build the **[Red Hat Hybrid Cloud Console](https://console.redhat.com)** at **Red Hat**. My public work there includes [80+ merged pull requests](https://github.com/search?q=author%3AJetyAdam+is%3Apr+is%3Amerged+org%3ARedHatInsights&type=pullrequests) across 15 open source repositories, on top of my work in private ones.
 
 **What I work with**
 
